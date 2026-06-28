@@ -9,7 +9,13 @@ members = [
     "platforms-data-gen",
     "platforms-table-gen",
     "quitters",
-    "rustsec"
+    "rustsec",
+]
+
+exclude = [
+    "myterriblecode/cargo-didiuse",
+    "myterriblecode/test_implementation",
+    "myterriblecode/check_vulnerabile_code_used",
 ]
 
 [workspace.dependencies]
